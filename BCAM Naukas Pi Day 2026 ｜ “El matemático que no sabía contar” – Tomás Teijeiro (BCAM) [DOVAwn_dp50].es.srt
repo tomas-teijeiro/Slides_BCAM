@@ -1,0 +1,1541 @@
+1
+00:00:10,000 --> 00:00:15,160
+Nuestro siguiente ponente es Tomás
+Teijeiro Campo, él es doctor en Ciencias
+
+2
+00:00:15,160 --> 00:00:17,160
+de la Computación e Inteligencia
+
+3
+00:00:17,160 --> 00:00:21,440
+Artificial. Eso no tiene ningún futuro,
+como sabemos, eso
+
+4
+00:00:21,440 --> 00:00:25,440
+es que es como estudiar Bellas Artes.
+Universidad de Santiago Compostela,
+
+5
+00:00:25,440 --> 00:00:31,600
+desde 2023 es investigador Ramón y Cajal
+en el BCAM y su trabajo está enfocado en
+
+6
+00:00:31,600 --> 00:00:36,240
+el desarrollo de algoritmos eficientes
+para el análisis y la interpretación de
+
+7
+00:00:36,240 --> 00:00:40,200
+biométricas, eh lo que hacemos así con
+el teléfono para que nos reconozca y nos
+
+8
+00:00:40,200 --> 00:00:44,280
+vea la cara, lo hace este hombre, en
+sistemas de monitorización de parámetros
+
+9
+00:00:44,280 --> 00:00:50,080
+fisiológicos. Pero hoy, al parecer, eh
+nos va a hablar de un matemático que no
+
+10
+00:00:50,080 --> 00:00:57,990
+sabía contar. Yo aquí sé unos cuantos.
+Y no quiero señalar.
+
+11
+00:00:57,990 --> 00:00:58,000
+
+
+12
+00:00:58,000 --> 00:01:06,510
+Bueno, un fuerte aplauso para Tomás.
+
+13
+00:01:06,510 --> 00:01:06,520
+
+
+14
+00:01:06,520 --> 00:01:10,040
+Bueno,
+muchas gracias, es un enorme placer
+
+15
+00:01:10,040 --> 00:01:15,360
+estar hoy aquí esta tarde.
+Cuando estaba preparando esta charla
+
+16
+00:01:15,360 --> 00:01:19,920
+tuve la idea de darle un como un toque
+de misterio, por lo menos al título,
+
+17
+00:01:19,920 --> 00:01:23,000
+pero al final, viendo esta presentación,
+pues me doy cuenta que más que una
+
+18
+00:01:23,000 --> 00:01:29,440
+presentación casi parece una esquela.
+Y no muy precisa, la verdad, no por lo
+
+19
+00:01:29,440 --> 00:01:33,760
+de no saber contar, que así así, sino
+porque ni siquiera soy matemático, como
+
+20
+00:01:33,760 --> 00:01:37,800
+ha comentado Javier.
+Pero bueno, todavía hay una forma peor
+
+21
+00:01:37,800 --> 00:01:41,880
+de empezar una charla científica que con
+tu propio obituario
+
+22
+00:01:41,880 --> 00:01:46,440
+y es basando las ideas que vas a
+desarrollar sobre las palabras de un
+
+23
+00:01:46,440 --> 00:01:51,360
+charlatán.
+Aquí tenemos al individuo en cuestión,
+
+24
+00:01:51,360 --> 00:01:56,400
+no sé si para todos es evidente quién
+es, para los que no lo conozcáis es Sam
+
+25
+00:01:56,400 --> 00:02:01,160
+Altman, el jefe de la empresa que está
+detrás de chat GPT.
+
+26
+00:02:01,160 --> 00:02:05,320
+Y normalmente con este tipo de
+personajes siempre aparece una gráfica,
+
+27
+00:02:05,320 --> 00:02:09,960
+como la que vemos ahí abajo, que sigue
+una función exponencial que no existe en
+
+28
+00:02:09,960 --> 00:02:13,760
+el mundo físico.
+Esto ya nos puede dar una idea de el
+
+29
+00:02:13,760 --> 00:02:18,880
+tipo de discursos que que vamos a oír.
+Entonces, en a finales de 2025, justo
+
+30
+00:02:18,880 --> 00:02:24,200
+antes de lanzar GPT5,
+Altman hizo estas declaraciones.
+
+31
+00:02:24,200 --> 00:02:28,600
+Con GPT3, que se publicó en 2020, mi
+sensación era la de estar hablando con
+
+32
+00:02:28,600 --> 00:02:35,000
+un estudiante de instituto.
+Con GPT4, que se lanzó 3 años después,
+
+33
+00:02:35,000 --> 00:02:39,120
+sentías que estabas discutiendo
+con un universitario.
+
+34
+00:02:39,120 --> 00:02:43,920
+Fijaos en las palabras que usa: "sentías"
+que estabas "hablando" con.
+
+35
+00:02:48,880 --> 00:02:54,520
+y en 2025, decía, con GPT5, es la
+primera vez que realmente sientes estar
+
+36
+00:02:54,520 --> 00:02:59,600
+hablando con un experto en cualquier
+tema a nivel de doctorado.
+
+37
+00:02:59,600 --> 00:03:03,400
+Esto, la evolución es realmente
+impresionante, en muy poco tiempo
+
+38
+00:03:03,400 --> 00:03:07,120
+Imagino que los que hayáis
+jugado con la inteligencia artificial,
+
+39
+00:03:07,120 --> 00:03:11,800
+supongo que casi todos, pues a lo mejor
+tenéis una idea de que más o menos
+
+40
+00:03:11,800 --> 00:03:15,920
+le da la razón. Entonces, para ir
+remontando un poco,
+
+41
+00:03:15,920 --> 00:03:19,440
+como científicos, ¿qué podemos hacer
+para ver si esto realmente es marketing,
+
+42
+00:03:19,440 --> 00:03:23,320
+si se ajusta a la verdad? Pues lo
+primero sería, pues ver a ver qué dicen
+
+43
+00:03:23,320 --> 00:03:26,320
+los verdaderos expertos, no el
+vendedor.
+
+44
+00:03:26,320 --> 00:03:29,200
+Entonces, aquí os voy a hablar muy
+brevemente de un artículo que fue
+
+45
+00:03:29,200 --> 00:03:33,800
+publicado hace un par de meses y entre
+la lista de autores está Terence Tao,
+
+46
+00:03:33,800 --> 00:03:39,080
+que es el matemático vivo más famoso,
+y también tenemos a Javier Gómez
+
+47
+00:03:39,080 --> 00:03:43,080
+Serrano, que es un ingeniero y
+matemático español muy reputado.
+
+48
+00:03:43,080 --> 00:03:46,320
+Entonces, ellos cogieron una
+inteligencia artificial, no exactamente
+
+49
+00:03:46,320 --> 00:03:49,640
+GPT, pero una tecnológicamente
+equivalente,
+
+50
+00:03:49,640 --> 00:03:53,320
+le presentaron 67 problemas de
+matemáticas
+
+51
+00:03:53,320 --> 00:03:57,680
+y vieron a ver cómo era capaz de
+resolverlos. Entonces,
+
+52
+00:03:57,680 --> 00:04:03,000
+dijeron que el sistema fue capaz de
+encontrar la mejor solución conocida en
+
+53
+00:04:03,000 --> 00:04:08,000
+la mayoría de casos y en algunos incluso
+mejorarla.
+
+54
+00:04:08,000 --> 00:04:12,320
+Y la conclusión es que este tipo de
+modelos de inteligencia artificial
+
+55
+00:04:12,320 --> 00:04:15,959
+pueden de forma autónoma descubrir eh
+construcciones matemáticas que
+
+56
+00:04:15,959 --> 00:04:19,400
+complementan la intuición humana.
+Entonces,
+
+57
+00:04:19,400 --> 00:04:23,040
+no voy a dudar de lo que dicen
+estas personas.
+
+58
+00:04:23,040 --> 00:04:28,200
+Parece que está muy alineado con lo que
+con lo que decía Sam Altman,
+
+59
+00:04:28,200 --> 00:04:32,240
+pero como científicos, ¿qué es lo
+siguiente que podemos hacer? Pues,
+
+60
+00:04:32,240 --> 00:04:37,680
+vamos a probarlo. Vamos a mancharnos las
+manos y ver lo que consigue hacer.
+
+61
+00:04:37,680 --> 00:04:42,960
+Bueno, aquí hay un breve resumen sobre
+los 67 problemas y cómo se comportó la
+
+62
+00:04:42,960 --> 00:04:47,000
+inteligencia artificial. Los verdes es
+que fue capaz de mejorar los resultados,
+
+63
+00:04:47,000 --> 00:04:50,400
+los grises que igualó lo que había y los
+rojos peor, pero bueno,
+
+64
+00:04:50,400 --> 00:04:53,760
+es cierto que si ves esto y dices que es
+equivalente a un doctor en matemáticas,
+
+65
+00:04:53,760 --> 00:04:57,840
+pues,
+parece cierto.
+
+66
+00:04:57,840 --> 00:05:02,040
+Entonces, ahora os voy a enseñar una
+conversación que tuve con GPT-5 hace más
+
+67
+00:05:02,040 --> 00:05:05,520
+o menos 3 meses,
+y aparte de lo que yo le pregunté, lo
+
+68
+00:05:05,520 --> 00:05:09,640
+que él me contestó, vamos a ver lo que
+se llaman las cadenas de razonamiento,
+
+69
+00:05:09,640 --> 00:05:13,960
+es decir, los estados por los que
+internamente la IA fue pasando antes de
+
+70
+00:05:13,960 --> 00:05:18,240
+dar una respuesta, porque es realmente
+lo más interesante.
+
+71
+00:05:18,240 --> 00:05:23,960
+Entonces, empecé a lo duro.
+¿Cuánto es 1000 + 1?
+
+72
+00:05:23,960 --> 00:05:27,600
+Vemos lo que razona el modelo.
+El usuario ha preguntado una cuestión
+
+73
+00:05:27,600 --> 00:05:32,040
+sencilla de matemáticas que reconozco
+como aritmética simple. La respuesta es
+
+74
+00:05:32,040 --> 00:05:36,800
+1001 y ahora, para ser una calculadora,
+pues se empieza a gustar un poco.
+
+75
+00:05:36,800 --> 00:05:40,360
+Tiene sentido responder de forma
+concisa, podría usar la notación típica
+
+76
+00:05:40,360 --> 00:05:44,560
+del español con separador de miles, pero
+bueno, me mantendré en el 1001 por
+
+77
+00:05:44,560 --> 00:05:50,320
+simplicidad. Vale, 1001, correcto.
+Bien, bien, bien, bien, nada que
+
+78
+00:05:50,320 --> 00:05:53,520
+objetar.
+Siguiente pregunta, ¿cuánto es 100.000 +
+
+79
+00:05:53,520 --> 00:05:55,640
+1?
+No voy a volver a poneros el
+
+80
+00:05:55,640 --> 00:05:58,240
+razonamiento porque era prácticamente
+idéntico.
+
+81
+00:05:58,240 --> 00:06:03,320
+100.001, muy bien.
+Siguiente pregunta, ¿cuánto es
+
+82
+00:06:03,320 --> 00:06:09,880
+1, 342 ceros + 1?
+Doctor en matemáticas, vale, esto es la
+
+83
+00:06:09,880 --> 00:06:14,280
+misma pregunta.
+Vamos a ver así de forma resumida lo que
+
+84
+00:06:14,280 --> 00:06:17,840
+fue diciendo.
+Calculando una suma grande, el usuario
+
+85
+00:06:17,840 --> 00:06:21,400
+pidió sumar 1 a un número muy grande que
+termina con una larga secuencia de
+
+86
+00:06:21,400 --> 00:06:25,720
+ceros. Para responder necesito
+reconocer que sumar 1 incrementará el
+
+87
+00:06:25,720 --> 00:06:29,440
+último dígito del número. Bien.
+Si termina en cero, el resultado
+
+88
+00:06:29,440 --> 00:06:34,000
+simplemente se convierte en un 1 seguido
+de todos los ceros originales.
+
+89
+00:06:34,000 --> 00:06:36,560
+Bueno.
+Así que incluso sin contar los ceros
+
+90
+00:06:36,560 --> 00:06:39,120
+puedo concluir que la suma es
+simplemente 1 seguido de la misma
+
+91
+00:06:39,120 --> 00:06:43,040
+cantidad de ceros. Mmm, va.
+Sigue razonando.
+
+92
+00:06:43,040 --> 00:06:46,640
+Comprendiendo las potencias de 10, muy
+bien. Vamos a las bases.
+
+93
+00:06:46,640 --> 00:06:50,320
+Analizando la estructura matemática de
+sumar 1 a una potencia de 10, el
+
+94
+00:06:50,320 --> 00:06:56,280
+resultado será pues un 1, tantos ceros
+menos 1 como había antes y un 1 al
+
+95
+00:06:56,280 --> 00:07:01,000
+final, vale, eso es correcto.
+Sigue razonando, vale, debería
+
+96
+00:07:01,000 --> 00:07:04,440
+proporcionar el número grande completo
+sin cortarlo.
+
+97
+00:07:04,440 --> 00:07:10,240
+Resultado, el mismo número pero con el
+último cero cambiado por un 1.
+
+98
+00:07:10,240 --> 00:07:14,360
+Lo damos por bueno, quiero decir, lo que
+dice no es mentira,
+
+99
+00:07:14,360 --> 00:07:19,280
+pero como calculadora dices, bueno,
+por favor, dime el resultado exacto,
+
+100
+00:07:19,280 --> 00:07:24,360
+necesito ponerlo en algún sitio.
+Estoy considerando la respuesta anterior
+
+101
+00:07:24,360 --> 00:07:27,240
+a la existente cambiar el último cero
+por un 1.
+
+102
+00:07:27,240 --> 00:07:30,720
+Dado que el número de ceros es enorme,
+me pregunto si la plataforma puede
+
+103
+00:07:30,720 --> 00:07:34,080
+manejar salidas tan largas.
+Ya le está echando la culpa al
+
+104
+00:07:34,080 --> 00:07:36,870
+ordenador.
+
+105
+00:07:36,870 --> 00:07:36,880
+
+
+106
+00:07:36,880 --> 00:07:41,040
+Tiene narices que un modelo con miles de
+millones de parámetros que ocupa decenas
+
+107
+00:07:41,040 --> 00:07:46,600
+de gigabytes en memoria
+por 300 caracteres diga que "ay que es
+
+108
+00:07:46,600 --> 00:07:50,480
+que la plataforma igual no puede
+manejarlo, es muy complicado".
+
+109
+00:07:50,480 --> 00:07:53,520
+Bueno, pero él sigue intentando
+responder. Debo especificar N con
+
+110
+00:07:53,520 --> 00:07:58,600
+precisión estimando el número de ceros.
+Bueno, al final voy a copiar la cadena
+
+111
+00:07:58,600 --> 00:08:02,200
+completa del usuario y modificaré el
+final para asegurarme de que sea
+
+112
+00:08:02,200 --> 00:08:05,600
+correcto.
+Vamos allá.
+
+113
+00:08:05,600 --> 00:08:09,160
+Respuesta real.
+Ha fallado.
+
+114
+00:08:09,160 --> 00:08:13,040
+No sé qué ha pasado. Internamente el
+resultado es null.
+
+115
+00:08:13,040 --> 00:08:16,840
+Muy bien.
+Eh me estás diciendo entonces que no
+
+116
+00:08:16,840 --> 00:08:20,070
+eres capaz de contar.
+
+117
+00:08:20,070 --> 00:08:20,080
+
+
+118
+00:08:20,080 --> 00:08:24,320
+El desafío del usuario parece girar en
+torno a mi capacidad para contar con
+
+119
+00:08:24,320 --> 00:08:27,440
+precisión.
+Probablemente busque un resultado
+
+120
+00:08:27,440 --> 00:08:30,919
+numérico exacto. Probablemente, sí sí
+sí.
+
+121
+00:08:30,919 --> 00:08:34,280
+Puedo explicar cortésmente que sí, que
+sé sumar.
+
+122
+00:08:34,280 --> 00:08:37,440
+Mi mejor respuesta es disculparme por
+una confusión y afirmar mi capacidad
+
+123
+00:08:37,440 --> 00:08:41,240
+para contar. Muy bien.
+El cálculo es correcto. Si tu número es
+
+124
+00:08:41,240 --> 00:08:45,960
+uno seguido K ceros, 10 elevado a K,
+puedes sumarle uno, obtienes 10 elevado
+
+125
+00:08:45,960 --> 00:08:49,000
+a K más uno, que escrito en dígitos es
+así.
+
+126
+00:08:49,000 --> 00:08:52,160
+Si quieres puedo contarte exactamente
+cuántos ceros hay en tu número y
+
+127
+00:08:52,160 --> 00:08:56,280
+devolvértelo de nuevo.
+¿Cómo prefieres? Vale, por favor, sí,
+
+128
+00:08:56,280 --> 00:08:59,760
+dime el número exacto con todos los
+dígitos.
+
+129
+00:08:59,760 --> 00:09:03,440
+Ay.
+Ha vuelto a fallar.
+
+130
+00:09:03,440 --> 00:09:07,760
+Está complicado esto. Parece que
+realmente no sabes contar.
+
+131
+00:09:07,760 --> 00:09:11,400
+Y la última respuesta fue, tienes razón,
+al copiar un número tan largo es fácil
+
+132
+00:09:11,400 --> 00:09:14,320
+cometer un error.
+Puedo darte el resultado exacto con
+
+133
+00:09:14,320 --> 00:09:18,200
+todos los dígitos. Por favor, ¿me
+confirmas cuántos ceros hay para poder
+
+134
+00:09:18,200 --> 00:09:21,760
+hacerlo?
+Vale.
+
+135
+00:09:21,760 --> 00:09:25,400
+Cuando hablas con expertos del tema
+dicen, claro, es que el tokenizador no
+
+136
+00:09:25,400 --> 00:09:29,120
+está preparado para cadenas tan largas,
+probablemente el modelo no ve el número
+
+137
+00:09:29,120 --> 00:09:34,080
+completo, es un fallo técnico, no es que
+la propia IA sea incapaz.
+
+138
+00:09:34,080 --> 00:09:39,440
+Otro ejemplo ya muy rápido, más visual.
+¿Cuántos círculos hay en esta imagen?
+
+139
+00:09:39,440 --> 00:09:44,080
+Una cuadrícula de 5 * 5.
+Contando puntos en la cuadrícula,
+
+140
+00:09:44,080 --> 00:09:48,280
+necesito contar con cuidado, muy bien. Y
+lo importante aquí, puedo confirmar
+
+141
+00:09:48,280 --> 00:09:53,640
+visualmente que hay 25 puntos. Muy bien,
+resultado 25.
+
+142
+00:09:53,640 --> 00:09:57,920
+Y en esta imagen, es la misma,
+simplemente dos filas están un poco
+
+143
+00:09:57,920 --> 00:10:03,640
+desplazadas a la derecha.
+La primera fila tiene 5 puntos, la
+
+144
+00:10:03,640 --> 00:10:07,240
+segunda podría tener solo cuatro, podría
+ser una cuadrícula desplazada, un total
+
+145
+00:10:07,240 --> 00:10:11,800
+de 28. Antes dijo que confirmaba
+visualmente que había 25.
+
+146
+00:10:11,800 --> 00:10:15,320
+Total, podría rodar los 25, vamos a
+contar con cuidado, la última columna
+
+147
+00:10:15,320 --> 00:10:21,280
+podría estar contada, no, el punto no
+está contado, es complicado, dice.
+
+148
+00:10:21,280 --> 00:10:24,840
+Estoy bastante convencido de que hay
+cinco filas, pero es difícil. Bueno,
+
+149
+00:10:24,840 --> 00:10:28,560
+parece que hay cinco filas y en la
+segunda y la cuarta solo tiene cuatro
+
+150
+00:10:28,560 --> 00:10:34,600
+puntos, hay 23.
+Muchas gracias.
+
+151
+00:10:34,600 --> 00:10:39,720
+Pues aparte de eh la anécdota de cómo un
+doctor en matemáticas
+
+152
+00:10:39,720 --> 00:10:42,400
+no puede ser capaz de hacer este tipo de
+cosas,
+
+153
+00:10:42,400 --> 00:10:46,040
+la cuestión es por qué, qué hay debajo
+de esto.
+
+154
+00:10:46,040 --> 00:10:50,160
+Y todo se resume en cómo aprendemos,
+cómo es el proceso de aprendizaje en
+
+155
+00:10:50,160 --> 00:10:54,080
+humanos y en máquinas.
+Básicamente, el aprendizaje tiene dos
+
+156
+00:10:54,080 --> 00:10:57,839
+patas. Por una parte, tenemos la
+memorización, que es la capacidad de
+
+157
+00:10:57,839 --> 00:11:01,320
+almacenar información,
+y por otra parte, tenemos la
+
+158
+00:11:01,320 --> 00:11:05,000
+generalización, es decir, lo que hemos
+aprendido poder aplicarlo en nuevas
+
+159
+00:11:05,000 --> 00:11:07,560
+situaciones.
+Básicamente, en esto consiste el
+
+160
+00:11:07,560 --> 00:11:12,040
+aprendizaje.
+Y humanos y máquinas nos comportamos de
+
+161
+00:11:12,040 --> 00:11:17,120
+forma tremendamente distinta en cada uno
+de los dos pasos.
+
+162
+00:11:17,120 --> 00:11:21,640
+Por ejemplo, en memoria,
+ahí la inteligencia artificial,
+
+163
+00:11:21,640 --> 00:11:25,160
+hay poco que hacer. Tiene una capacidad
+prácticamente ilimitada, si quieres
+
+164
+00:11:25,160 --> 00:11:29,320
+ampliarla, metes más discos duros,
+listo. Fidelidad absoluta, corrección de
+
+165
+00:11:29,320 --> 00:11:34,840
+errores, cada bit se almacena de forma
+perfecta, no es posible perderlo, la
+
+166
+00:11:34,840 --> 00:11:39,400
+persistencia lo que dure y transferencia
+instantánea, lo que sabe una IA lo puede
+
+167
+00:11:39,400 --> 00:11:44,760
+saber otra instantáneamente.
+Sin embargo, la memoria humana, pues ya
+
+168
+00:11:44,760 --> 00:11:48,920
+sabemos cómo va un poco.
+La de corto plazo
+
+169
+00:11:48,920 --> 00:11:53,280
+llegas a la nevera, abres y ya no sabes
+por qué estás ahí.
+
+170
+00:11:53,280 --> 00:11:56,720
+La volatilidad es extrema, la
+degradación no tiene que ver con si algo
+
+171
+00:11:56,720 --> 00:12:00,560
+lo has observado antes o después, el
+cerebro olvida y recuerda lo que
+
+172
+00:12:00,560 --> 00:12:03,880
+prácticamente
+le da la gana.
+
+173
+00:12:03,880 --> 00:12:07,960
+Y la memoria a largo plazo tampoco no es
+mucho mejor, si no no habría tanta gente
+
+174
+00:12:07,960 --> 00:12:12,640
+pensando que los 80 eran una época
+maravillosa.
+
+175
+00:12:12,640 --> 00:12:17,000
+Tenemos falsos recuerdos, nuestros
+recuerdos se modifican por nuestras
+
+176
+00:12:17,000 --> 00:12:21,240
+emociones, nuestras sensaciones
+y también comunicar lo que tenemos en
+
+177
+00:12:21,240 --> 00:12:24,960
+nuestra memoria es sumamente difícil
+para los humanos.
+
+178
+00:12:24,960 --> 00:12:28,160
+Entonces, en memoria, pues vamos
+perdiendo.
+
+179
+00:12:28,160 --> 00:12:33,040
+Pero bueno, la generalización
+es otra es otra historia.
+
+180
+00:12:33,040 --> 00:12:38,200
+Ahí, la inteligencia artificial, y
+en particular las que
+
+181
+00:12:38,200 --> 00:12:41,839
+están basadas en redes neuronales, que
+son todas las que están en boga a día de
+
+182
+00:12:41,839 --> 00:12:45,880
+hoy, solo tienen un mecanismo de
+generalización, que es realizar
+
+183
+00:12:45,880 --> 00:12:49,800
+promedios.
+Es el único mecanismo que tienen.
+
+184
+00:12:49,800 --> 00:12:53,200
+Para ilustrarlo, voy a poner un
+ejemplo que es uno de los primeros
+
+185
+00:12:53,200 --> 00:12:56,680
+problemas que resolvieron con cierta
+competencia las redes neuronales, que
+
+186
+00:12:56,680 --> 00:13:00,760
+fue el reconocimiento de dígitos
+manuscritos.
+
+187
+00:13:00,760 --> 00:13:04,880
+Hay una base de datos muy famosa, se
+denomina MNIST, que tiene 60.000
+
+188
+00:13:04,880 --> 00:13:10,160
+ejemplos de dígitos manuscritos, todos
+bien recortaditos, encuadrados
+
+189
+00:13:10,160 --> 00:13:15,360
+y la red neuronal es capaz de aprender
+sobre esos 60.000 ejemplos, ya nos da
+
+190
+00:13:15,360 --> 00:13:19,640
+una idea del orden de magnitud, a
+reconocer pues si un dígito es 0, 1, 2 o
+
+191
+00:13:19,640 --> 00:13:23,000
+3.
+¿Cómo generalizan estas redes? Pues no
+
+192
+00:13:23,000 --> 00:13:26,880
+es exactamente como lo vamos a
+explicar después, pero la idea sería
+
+193
+00:13:26,880 --> 00:13:30,760
+algo así.
+El concepto de cero sería pues una
+
+194
+00:13:30,760 --> 00:13:34,840
+especie de promedio de la pinta que
+tienen todos los ceros en el conjunto de
+
+195
+00:13:34,840 --> 00:13:38,080
+datos.
+Realmente no es tan básico y las
+
+196
+00:13:38,080 --> 00:13:41,360
+inteligencias artificiales han llegado a
+un nivel de sofisticación al hacer
+
+197
+00:13:41,360 --> 00:13:44,720
+promedios muy alto.
+Es decir, puede hacer un promedio de una
+
+198
+00:13:44,720 --> 00:13:48,960
+zona de la imagen, promedios de
+promedios, tener varios ejemplos para
+
+199
+00:13:48,960 --> 00:13:53,640
+cada clase. Todo esto lo hace. De hecho,
+la inteligencia artificial ha llegado al
+
+200
+00:13:53,640 --> 00:13:58,840
+punto de que puede hacerte el promedio
+entre rey y mujer y el resultado es
+
+201
+00:13:58,840 --> 00:14:01,240
+reina,
+lo cual
+
+202
+00:14:01,240 --> 00:14:05,240
+no es trivial.
+Quiero decir, ahí hay cierto cierto
+
+203
+00:14:05,240 --> 00:14:09,520
+razonamiento abstracto.
+Sin embargo, esto los humanos también lo
+
+204
+00:14:09,520 --> 00:14:13,400
+sabemos hacer. En parte
+también por culpa de nuestra mala
+
+205
+00:14:13,400 --> 00:14:18,480
+memoria, nos vemos obligados a eliminar
+detalles, abstraer y hacemos algo
+
+206
+00:14:18,480 --> 00:14:21,200
+parecido.
+Pero además tenemos otra arma de
+
+207
+00:14:21,200 --> 00:14:25,880
+generalización.
+Un arma tan potente que las máquinas no
+
+208
+00:14:25,880 --> 00:14:32,280
+la han conseguido controlar hasta ahora.
+Y esa arma es la inducción.
+
+209
+00:14:32,280 --> 00:14:35,760
+¿Y qué es la inducción? Pues para
+explicar lo que es la inducción vamos a
+
+210
+00:14:35,760 --> 00:14:41,960
+irnos 2,300 años atrás, más o menos,
+a tiempos de Aristóteles, cuando por
+
+211
+00:14:41,960 --> 00:14:46,240
+primera vez se formalizó el razonamiento
+humano.
+
+212
+00:14:46,240 --> 00:14:49,320
+Hay,
+a grosso modo, tres tipos distintos de
+
+213
+00:14:49,320 --> 00:14:53,320
+razonamiento. El primero, el
+más conocido, es el razonamiento
+
+214
+00:14:53,320 --> 00:14:57,440
+deductivo,
+que se ilustra muy bien con el típico
+
+215
+00:14:57,440 --> 00:15:02,720
+silogismo. Nosotros observamos un hecho
+A y sabemos que si A es verdadero, pues
+
+216
+00:15:02,720 --> 00:15:06,320
+C también debe serlo. Por lo tanto,
+concluimos que C es verdadero. Aquí
+
+217
+00:15:06,320 --> 00:15:09,400
+debería verse una fórmula, pero no
+funciona. Bueno.
+
+218
+00:15:09,400 --> 00:15:14,440
+La idea es eso. Tenemos A, una regla que
+dice que A implica C, entonces
+
+219
+00:15:14,440 --> 00:15:19,160
+concluimos C. Esto siempre es correcto.
+Por ejemplo, un razonamiento de este
+
+220
+00:15:19,160 --> 00:15:23,000
+tipo, "Ese pájaro es un cuervo,
+todos los cuervos son negros, por lo
+
+221
+00:15:23,000 --> 00:15:26,880
+tanto ese pájaro es negro.
+Correcto, esto siempre es verdad. De
+
+222
+00:15:26,880 --> 00:15:29,560
+hecho es
+el único tipo de razonamiento que está
+
+223
+00:15:29,560 --> 00:15:34,200
+permitido en matemáticas. Si tú haces
+una demostración de algo y cualquier
+
+224
+00:15:34,200 --> 00:15:38,280
+razonamiento intermedio, si no sigue
+esta forma,
+
+225
+00:15:38,280 --> 00:15:41,280
+inmediatamente es invalidado, nadie te
+lo va a aceptar.
+
+226
+00:15:41,280 --> 00:15:45,280
+Sin embargo, los humanos hacemos mucho
+más que esto.
+
+227
+00:15:45,280 --> 00:15:48,880
+Porque en este tipo de razonamiento la
+conclusión siempre está contenida dentro
+
+228
+00:15:48,880 --> 00:15:52,120
+de las premisas, no amplía lo que se
+sabe.
+
+229
+00:15:52,120 --> 00:15:57,640
+Entonces, el siguiente tipo de
+razonamiento sería la abducción.
+
+230
+00:15:57,640 --> 00:16:01,240
+Empezamos a meternos un poco en
+terreno pantanoso.
+
+231
+00:16:01,240 --> 00:16:05,960
+Entonces, es una pena no poder verlo,
+pero bueno.
+
+232
+00:16:05,960 --> 00:16:10,040
+Eh si la deducción partía de una regla
+que va de un antecedente a un
+
+233
+00:16:10,040 --> 00:16:14,840
+consecuente y observando el antecedente
+tenemos el consecuente,
+
+234
+00:16:14,840 --> 00:16:19,520
+la abducción lo que hace es sobre la
+misma regla, pues darle la vuelta.
+
+235
+00:16:19,520 --> 00:16:25,040
+Si nosotros observamos el consecuente,
+concluimos que el antecedente es cierto.
+
+236
+00:16:25,040 --> 00:16:28,560
+Por ejemplo,
+ese pájaro es negro, sabemos que todos
+
+237
+00:16:28,560 --> 00:16:33,000
+los cuervos son negros,
+por lo tanto ese pájaro es un cuervo.
+
+238
+00:16:33,000 --> 00:16:37,320
+Aquí
+eh los más puristas dirían, cuidado,
+
+239
+00:16:37,320 --> 00:16:41,400
+cuidado que te estás equivocando, tú no
+puedes razonar así, no puedes.
+
+240
+00:16:41,400 --> 00:16:45,200
+De hecho, en filosofía es lo que nos
+enseñaron, es una falacia, la falacia de
+
+241
+00:16:45,200 --> 00:16:49,640
+verificación del consecuente y no
+deberíamos basarnos en ella.
+
+242
+00:16:49,640 --> 00:16:53,520
+Sin embargo, este razonamiento nos salva
+la vida todos los días y lo estamos
+
+243
+00:16:53,520 --> 00:16:56,880
+aplicando constantemente.
+Por una parte es la base del
+
+244
+00:16:56,880 --> 00:17:00,120
+diagnóstico, normalmente las
+enfermedades son las que causan los
+
+245
+00:17:00,120 --> 00:17:04,839
+síntomas. Sin embargo, un médico siempre
+va a partir de los síntomas y concluir
+
+246
+00:17:04,839 --> 00:17:08,839
+que tienes una determinada enfermedad.
+Puede equivocarse,
+
+247
+00:17:08,839 --> 00:17:12,240
+pero normalmente y en base a la
+experiencia es capaz de hacerlo de
+
+248
+00:17:12,240 --> 00:17:16,680
+forma correcta. También un policía,
+cuando está intentando resolver un crimen,
+
+249
+00:17:16,680 --> 00:17:20,800
+todos son este tipo de razonamientos.
+Pero no es solo un razonamiento que
+
+250
+00:17:20,800 --> 00:17:26,160
+aplicamos de forma consciente,
+intelectualmente muy avanzado, sabiendo
+
+251
+00:17:26,160 --> 00:17:29,800
+que podemos equivocarnos, no, no, no.
+Nuestro cerebro funciona con esto
+
+252
+00:17:29,800 --> 00:17:34,960
+continuamente. De hecho, la percepción
+humana es un proceso abductivo.
+
+253
+00:17:34,960 --> 00:17:40,200
+Y, por ejemplo, si yo os digo:
+Tenemos una discusión con nuestra jefa,
+
+254
+00:17:40,200 --> 00:17:45,600
+una discusión crítica, ¿cuál es la mejor
+forma de terminarla?
+
+255
+00:17:45,600 --> 00:17:49,520
+Pues, por supuesto, con una hoja de ruta
+que nos permita clarificar la
+
+256
+00:17:49,520 --> 00:17:54,350
+situación y seguir adelante.
+
+257
+00:17:54,350 --> 00:17:54,360
+
+
+258
+00:17:54,360 --> 00:17:59,360
+Y, por último, ya llegamos al modo
+definitivo, que es la inducción.
+
+259
+00:17:59,360 --> 00:18:04,880
+La deducción lo que hacía era partir de
+una regla de implicación, iba de
+
+260
+00:18:04,880 --> 00:18:08,760
+antecedente a consecuente, la abducción
+de consecuente a antecedente,
+
+261
+00:18:08,760 --> 00:18:13,040
+pues la inducción observa dos hechos y
+dice, vale, pues el primero implica el
+
+262
+00:18:13,040 --> 00:18:17,960
+segundo, creamos la regla.
+El razonamiento, ese pájaro es negro,
+
+263
+00:18:17,960 --> 00:18:23,720
+ese pájaro es un cuervo, por lo tanto,
+todos los pájaros negros son cuervos.
+
+264
+00:18:23,720 --> 00:18:27,240
+Ahora ya diréis, bueno, por ahí ya no
+paso, lo siento mucho, mira, la
+
+265
+00:18:27,240 --> 00:18:31,960
+abducción vale, puedes asociarla con
+probabilidades, pero no, no podemos
+
+266
+00:18:31,960 --> 00:18:35,400
+razonar así porque si no esto sería un
+desastre.
+
+267
+00:18:35,400 --> 00:18:39,320
+Sin embargo,
+os pediría un poco de perspectiva porque
+
+268
+00:18:39,320 --> 00:18:43,600
+realmente es exactamente así como
+razonamos en todo momento.
+
+269
+00:18:43,600 --> 00:18:48,360
+De hecho, en este ejemplo, modificamos
+pájaro por persona, cuervo por
+
+270
+00:18:48,360 --> 00:18:52,560
+delincuente y ya tenemos un programa
+electoral completo.
+
+271
+00:18:52,560 --> 00:18:56,280
+Y,
+por desgracia, uno bastante exitoso hoy
+
+272
+00:18:56,280 --> 00:19:00,800
+en día.
+Pero realmente es así como razonamos.
+
+273
+00:19:00,800 --> 00:19:04,480
+Por ello, la inducción es la base de lo
+mejor, pero también de lo peor del
+
+274
+00:19:04,480 --> 00:19:09,040
+razonamiento humano.
+Por una parte, es el origen de nuestros
+
+275
+00:19:09,040 --> 00:19:12,920
+prejuicios. Si nosotros vamos
+conduciendo por la autopista a 120,
+
+276
+00:19:12,920 --> 00:19:17,040
+adelantando un camión
+y en el retrovisor aparece un BMW.
+
+277
+00:19:17,040 --> 00:19:20,760
+Nosotros decimos, vale, en menos de 10
+segundos voy a recibir una ráfaga de
+
+278
+00:19:20,760 --> 00:19:24,200
+luces,
+posiblemente un pitonazo
+
+279
+00:19:24,200 --> 00:19:29,320
+y al final acabaré siendo adelantado por
+la derecha, sin intermitentes, claro.
+
+280
+00:19:29,320 --> 00:19:33,040
+Pero todos sabemos que esto no está
+bien, esto es un prejuicio. No todos los
+
+281
+00:19:33,040 --> 00:19:38,840
+conductores de BMW hacen esto, ¿verdad?
+No, no todos.
+
+282
+00:19:38,840 --> 00:19:43,350
+Los de Audi y Porsche también.
+
+283
+00:19:43,350 --> 00:19:43,360
+
+
+284
+00:19:43,360 --> 00:19:47,320
+Pero este razonamiento también es el que
+nos permite que se nos caiga una manzana
+
+285
+00:19:47,320 --> 00:19:52,920
+en la cabeza y decir, ah, la luna hace
+exactamente lo mismo.
+
+286
+00:19:52,920 --> 00:19:56,720
+Y a partir de ahí sacar una ley de
+gravitación universal que nos permita
+
+287
+00:19:56,720 --> 00:20:00,440
+explicar
+todos los movimientos del universo.
+
+288
+00:20:00,440 --> 00:20:03,960
+Y esto es lo bonito, es el mismo esquema
+de razonamiento,
+
+289
+00:20:03,960 --> 00:20:09,480
+pero nos puede llevar a lo mejor como
+personas y a lo peor como personas.
+
+290
+00:20:09,480 --> 00:20:14,160
+Entonces, ya para terminar, quería
+compartir algunas reflexiones finales,
+
+291
+00:20:14,160 --> 00:20:20,670
+personales, probablemente no estará
+todo el mundo de acuerdo, pero
+
+292
+00:20:20,670 --> 00:20:20,680
+
+
+293
+00:20:20,680 --> 00:20:24,320
+la charla se titulaba el matemático que
+no sabía contar,
+
+294
+00:20:24,320 --> 00:20:27,880
+pero realmente debería ser el matemático
+que no podía contar.
+
+295
+00:20:27,880 --> 00:20:31,560
+Da igual la cantidad de datos, da igual
+la cantidad de computación que metamos a
+
+296
+00:20:31,560 --> 00:20:35,960
+los modelos de lenguaje,
+esta capacidad, por cómo están
+
+297
+00:20:35,960 --> 00:20:40,520
+diseñados, nunca van a poder
+adquirirla.
+
+298
+00:20:40,520 --> 00:20:44,480
+Podrán hacer trampas para que no pasen
+estas cosas cuando la gente pregunte,
+
+299
+00:20:44,480 --> 00:20:48,590
+pero en el fondo no van a tener esa
+capacidad.
+
+300
+00:20:48,590 --> 00:20:48,600
+
+
+301
+00:20:48,600 --> 00:20:51,840
+Y esto sí que es una opinión muy
+personal, lo que hemos visto en la
+
+302
+00:20:51,840 --> 00:20:54,840
+inteligencia artificial en los últimos
+años
+
+303
+00:20:54,840 --> 00:21:00,120
+no es tanto el principio como el culmen
+de una tecnología después de 40 años de
+
+304
+00:21:00,120 --> 00:21:03,960
+desarrollo técnico, un desarrollo
+impresionante, ciertamente, pero es a lo
+
+305
+00:21:03,960 --> 00:21:07,760
+que han podido llegar. Lo que nos están
+prometiendo de que en 5 años
+
+306
+00:21:07,760 --> 00:21:11,880
+desaparecerá el trabajo humano,
+eso se conseguirá con una tecnología que
+
+307
+00:21:11,880 --> 00:21:18,120
+a día de hoy no existe.
+Pueden crearla o no, pero
+
+308
+00:21:18,120 --> 00:21:22,600
+así es como yo lo veo.
+Y por último,
+
+309
+00:21:22,600 --> 00:21:27,000
+eh decir que a día de hoy todavía
+nosotros tenemos capacidades únicas para
+
+310
+00:21:27,000 --> 00:21:30,480
+descubrir la realidad.
+Así que, por favor, no permitamos que
+
+311
+00:21:30,480 --> 00:21:35,280
+las utilicen contra nosotros.
+Muchas gracias.
+

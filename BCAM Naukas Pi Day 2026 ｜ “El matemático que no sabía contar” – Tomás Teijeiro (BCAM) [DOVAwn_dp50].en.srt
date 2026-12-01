@@ -1,0 +1,1502 @@
+1
+00:00:10,000 --> 00:00:15,160
+Our next speaker is Tomás
+Teijeiro Campo. He holds a PhD
+
+2
+00:00:15,160 --> 00:00:17,160
+in Computer Science and Artificial
+
+3
+00:00:17,160 --> 00:00:21,440
+Intelligence. And that, as we know,
+has no future whatsoever — it's
+
+4
+00:00:21,440 --> 00:00:25,440
+like studying Fine Arts. A graduate of
+the University of Santiago de Compostela,
+
+5
+00:00:25,440 --> 00:00:31,600
+since 2023 a Ramón y Cajal researcher
+at BCAM, and his work focuses on
+
+6
+00:00:31,600 --> 00:00:36,240
+the development of efficient algorithms
+for the analysis and interpretation of
+
+7
+00:00:36,240 --> 00:00:40,200
+biometrics — you know, what we do with
+our phones so they recognize us and see
+
+8
+00:00:40,200 --> 00:00:44,280
+our face — and also in systems that
+monitor physiological parameters.
+
+9
+00:00:44,280 --> 00:00:50,080
+But today, apparently, he's going to
+talk to us about a mathematician
+
+10
+00:00:50,080 --> 00:00:57,990
+who didn't know how to count. I know a
+few of those here. I won't point fingers.
+
+11
+00:00:57,990 --> 00:00:58,000
+
+
+12
+00:00:58,000 --> 00:01:06,510
+So please, a big round of applause
+for Tomás.
+
+13
+00:01:06,510 --> 00:01:06,520
+
+
+14
+00:01:06,520 --> 00:01:10,040
+Well, thank you very much — it's an
+enormous pleasure
+
+15
+00:01:10,040 --> 00:01:15,360
+to be here this evening. When I was
+preparing this talk, I had the idea of
+
+16
+00:01:15,360 --> 00:01:19,920
+giving it a bit of a mysterious touch, at
+least to the title — but in the end,
+
+17
+00:01:19,920 --> 00:01:23,000
+looking at this presentation, I realize
+it looks less like a
+
+18
+00:01:23,000 --> 00:01:29,440
+presentation than an obituary. And not a
+very accurate one, honestly — not for the
+
+19
+00:01:29,440 --> 00:01:33,760
+not-knowing-how-to-count part, but because
+I'm not even a mathematician, as Javier
+
+20
+00:01:33,760 --> 00:01:37,800
+just pointed out. But there is an even
+worse way to start a scientific talk than
+
+21
+00:01:37,800 --> 00:01:41,880
+with your own obituary: it's basing
+
+22
+00:01:41,880 --> 00:01:46,440
+the ideas you're going to develop on
+
+23
+00:01:46,440 --> 00:01:51,360
+the words of a huckster. So, here's the
+individual in question —
+
+24
+00:01:51,360 --> 00:01:56,400
+I'm not sure everyone recognizes him; for
+those who don't, this is Sam
+
+25
+00:01:56,400 --> 00:02:01,160
+Altman, the CEO of the company behind
+ChatGPT.
+
+26
+00:02:01,160 --> 00:02:05,320
+And with people like this, there's
+always a chart too —
+
+27
+00:02:05,320 --> 00:02:09,960
+like the one we see down there, following
+an exponential function that doesn't exist
+
+28
+00:02:09,960 --> 00:02:13,760
+in the physical world. That already gives
+us an idea of the kind of speeches
+
+29
+00:02:13,760 --> 00:02:18,880
+we're about to hear. So, at the end of
+2025, just before launching GPT-5,
+
+30
+00:02:18,880 --> 00:02:24,200
+Altman made these statements:
+
+31
+00:02:24,200 --> 00:02:28,600
+"With GPT-3, which was released in 2020,
+my feeling was that I was talking to
+
+32
+00:02:28,600 --> 00:02:35,000
+a high-school student. With GPT-4, launched
+three years later,
+
+33
+00:02:35,000 --> 00:02:39,120
+you felt you were discussing with a
+college graduate."
+
+34
+00:02:39,120 --> 00:02:43,920
+Notice the words he uses: you "felt" you
+were "talking" with.
+
+35
+00:02:48,880 --> 00:02:54,520
+And in 2025, he said, with GPT-5 it's the
+first time you really feel you're
+
+36
+00:02:54,520 --> 00:02:59,600
+talking with an expert on any subject,
+at the level of a PhD.
+
+37
+00:02:59,600 --> 00:03:03,400
+The evolution is truly impressive, in very
+little time.
+
+38
+00:03:03,400 --> 00:03:07,120
+I imagine that those of you who have
+played with AI —
+
+39
+00:03:07,120 --> 00:03:11,800
+which I guess is almost everyone — may
+well feel it's more or less
+
+40
+00:03:11,800 --> 00:03:15,920
+on target. So, to start clawing our way
+back a little:
+
+41
+00:03:15,920 --> 00:03:19,440
+as scientists, what can we do to see
+whether this is really marketing,
+
+42
+00:03:19,440 --> 00:03:23,320
+or whether it holds true? Well, the first
+thing would be to check what
+
+43
+00:03:23,320 --> 00:03:26,320
+the real experts say — not the salesman.
+
+44
+00:03:26,320 --> 00:03:29,200
+So, I'm going to tell you very briefly
+about a paper that was
+
+45
+00:03:29,200 --> 00:03:33,800
+published a couple of months ago, and
+among the authors is Terence Tao,
+
+46
+00:03:33,800 --> 00:03:39,080
+the most famous living mathematician, and
+we also have Javier Gómez
+
+47
+00:03:39,080 --> 00:03:43,080
+Serrano, a highly reputed Spanish engineer
+and mathematician.
+
+48
+00:03:43,080 --> 00:03:46,320
+So, they took an AI — not exactly
+
+49
+00:03:46,320 --> 00:03:49,640
+GPT, but a technologically equivalent one —
+
+50
+00:03:49,640 --> 00:03:53,320
+presented it with 67 math problems,
+
+51
+00:03:53,320 --> 00:03:57,680
+and looked at how it managed to solve them.
+So,
+
+52
+00:03:57,680 --> 00:04:03,000
+they said the system was able to find the
+best known solution in
+
+53
+00:04:03,000 --> 00:04:08,000
+most cases, and even improved on it in some.
+
+54
+00:04:08,000 --> 00:04:12,320
+And the conclusion is that this kind of
+AI model can
+
+55
+00:04:12,320 --> 00:04:15,959
+autonomously discover mathematical
+constructions that
+
+56
+00:04:15,959 --> 00:04:19,400
+complement human intuition. So,
+
+57
+00:04:19,400 --> 00:04:23,040
+I'm not going to question what these people
+are saying.
+
+58
+00:04:23,040 --> 00:04:28,200
+It seems to line up very well with what
+Sam Altman was saying.
+
+59
+00:04:28,200 --> 00:04:32,240
+But as scientists, what can we do next?
+Well,
+
+60
+00:04:32,240 --> 00:04:37,680
+let's put it to the test. Let's get our
+hands dirty and see what it can do.
+
+61
+00:04:37,680 --> 00:04:42,960
+So, here's a brief summary of the 67
+problems and how the
+
+62
+00:04:42,960 --> 00:04:47,000
+AI behaved. Green means it improved the
+results, grey that it matched
+
+63
+00:04:47,000 --> 00:04:50,400
+what was already there, and red, worse.
+But, it's true that if
+
+64
+00:04:50,400 --> 00:04:53,760
+you see this and say it's the equivalent
+of a PhD in mathematics,
+
+65
+00:04:53,760 --> 00:04:57,840
+well, it seems true.
+
+66
+00:04:57,840 --> 00:05:02,040
+So, now I'll show you a conversation I had
+with GPT-5 about
+
+67
+00:05:02,040 --> 00:05:05,520
+three months ago or so. And besides what
+I asked and what
+
+68
+00:05:05,520 --> 00:05:09,640
+it answered, we're going to look at what
+are called the reasoning chains —
+
+69
+00:05:09,640 --> 00:05:13,960
+the internal states the AI went through
+before
+
+70
+00:05:13,960 --> 00:05:18,240
+giving a response — because that's the
+really interesting part.
+
+71
+00:05:18,240 --> 00:05:23,960
+So, I started off with a hard one.
+What's 1000 + 1?
+
+72
+00:05:23,960 --> 00:05:27,600
+Let's see how the model reasons. "The user
+has asked a simple
+
+73
+00:05:27,600 --> 00:05:32,040
+math question, which I recognize as basic
+arithmetic. The answer is
+
+74
+00:05:32,040 --> 00:05:36,800
+1001." And now, for a calculator, it's
+starting to get fond of itself.
+
+75
+00:05:36,800 --> 00:05:40,360
+"It makes sense to respond concisely; I
+could use the typical
+
+76
+00:05:40,360 --> 00:05:44,560
+notation with a thousands separator, but
+I'll stay with 1001 for
+
+77
+00:05:44,560 --> 00:05:50,320
+simplicity." OK: 1001, correct. Good, good,
+good, good — nothing to
+
+78
+00:05:50,320 --> 00:05:53,520
+object to. Next question: what's
+100,000 +
+
+79
+00:05:53,520 --> 00:05:55,640
+1? I'm not going to show you the
+
+80
+00:05:55,640 --> 00:05:58,240
+reasoning again, because it was practically
+identical.
+
+81
+00:05:58,240 --> 00:06:03,320
+100,001. Very good. Next question:
+what's
+
+82
+00:06:03,320 --> 00:06:09,880
+1 followed by 342 zeros, plus 1?
+A doctor of mathematics. OK,
+
+83
+00:06:09,880 --> 00:06:14,280
+this is the same question. Let's briefly
+look at what it
+
+84
+00:06:14,280 --> 00:06:17,840
+went on saying. "Computing a large sum:
+the user
+
+85
+00:06:17,840 --> 00:06:21,400
+asked to add 1 to a very large number that
+ends in a long sequence
+
+86
+00:06:21,400 --> 00:06:25,720
+of zeros. To respond, I need to recognize
+that adding 1 increases
+
+87
+00:06:25,720 --> 00:06:29,440
+the last digit of the number." Good. "If it
+ends in zero, the result
+
+88
+00:06:29,440 --> 00:06:34,000
+simply becomes a 1 followed by all the
+original zeros."
+
+89
+00:06:34,000 --> 00:06:36,560
+Right. "So even without counting the zeros
+
+90
+00:06:36,560 --> 00:06:39,120
+I can conclude that the sum is simply 1
+followed by the same
+
+91
+00:06:39,120 --> 00:06:43,040
+number of zeros." Hmm. There it goes — it
+keeps reasoning.
+
+92
+00:06:43,040 --> 00:06:46,640
+"Understanding powers of ten." Very good.
+Let's get to the bottom of this.
+
+93
+00:06:46,640 --> 00:06:50,320
+"Analyzing the mathematical structure of
+adding 1 to a power of ten: the
+
+94
+00:06:50,320 --> 00:06:56,280
+result will be a 1, then one fewer zero
+than before, and a final 1.
+
+95
+00:06:56,280 --> 00:07:01,000
+OK, that's correct." It keeps reasoning.
+"I should
+
+96
+00:07:01,000 --> 00:07:04,440
+provide the complete large number without
+truncating it."
+
+97
+00:07:04,440 --> 00:07:10,240
+"Result: the same number, but with the last
+zero changed to a 1."
+
+98
+00:07:10,240 --> 00:07:14,360
+We'll take it as good. I mean, what it
+says is not false,
+
+99
+00:07:14,360 --> 00:07:19,280
+but as a calculator you say: please, give
+me the exact result,
+
+100
+00:07:19,280 --> 00:07:24,360
+I need to put it somewhere. "I'm
+considering replacing the previous
+
+101
+00:07:24,360 --> 00:07:27,240
+answer, changing the last zero to a 1.
+
+102
+00:07:27,240 --> 00:07:30,720
+Since the number of zeros is enormous,
+I wonder whether the platform can
+
+103
+00:07:30,720 --> 00:07:34,080
+handle such long outputs." Now it's
+blaming the
+
+104
+00:07:34,080 --> 00:07:36,870
+computer.
+
+105
+00:07:36,870 --> 00:07:36,880
+
+
+106
+00:07:36,880 --> 00:07:41,040
+It's pretty funny that a model with
+billions of parameters, taking up tens
+
+107
+00:07:41,040 --> 00:07:46,600
+of gigabytes in memory, says over 300
+characters: "oh, maybe
+
+108
+00:07:46,600 --> 00:07:50,480
+the platform can't handle it, it's very
+complicated."
+
+109
+00:07:50,480 --> 00:07:53,520
+But anyway, it keeps trying to answer. "I
+must specify N
+
+110
+00:07:53,520 --> 00:07:58,600
+precisely, estimating the number of zeros.
+Well, in the end I'll copy the
+
+111
+00:07:58,600 --> 00:08:02,200
+user's full string and modify the end to
+make sure it's
+
+112
+00:08:02,200 --> 00:08:05,600
+correct." Here we go.
+
+113
+00:08:05,600 --> 00:08:09,160
+The actual answer. It failed.
+
+114
+00:08:09,160 --> 00:08:13,040
+I don't know what happened. Internally,
+the result is null.
+
+115
+00:08:13,040 --> 00:08:16,840
+Very good. So you're telling me you're
+
+116
+00:08:16,840 --> 00:08:20,070
+not able to count.
+
+117
+00:08:20,070 --> 00:08:20,080
+
+
+118
+00:08:20,080 --> 00:08:24,320
+"The user's challenge seems to revolve
+around my ability to count
+
+119
+00:08:24,320 --> 00:08:27,440
+precisely. They're probably looking for an
+exact
+
+120
+00:08:27,440 --> 00:08:30,919
+numerical result." Probably, yes, yes, yes.
+
+121
+00:08:30,919 --> 00:08:34,280
+"I can politely explain that yes, I do
+know how to add."
+
+122
+00:08:34,280 --> 00:08:37,440
+"My best response is to apologize for the
+confusion and affirm my
+
+123
+00:08:37,440 --> 00:08:41,240
+ability to count." Very good. "The
+calculation is correct. If your number is
+
+124
+00:08:41,240 --> 00:08:45,960
+one followed by K zeros — 10 to the K —
+you can add one, and you get 10
+
+125
+00:08:45,960 --> 00:08:49,000
+to the K plus one, which written out in
+digits looks like this.
+
+126
+00:08:49,000 --> 00:08:52,160
+"If you'd like, I can count exactly how
+many zeros are in your number
+
+127
+00:08:52,160 --> 00:08:56,280
+and give it back to you. Which would you
+prefer?" OK, yes, please,
+
+128
+00:08:56,280 --> 00:08:59,760
+give me the exact number with all its
+digits.
+
+129
+00:08:59,760 --> 00:09:03,440
+Oh no. It's failed again.
+
+130
+00:09:03,440 --> 00:09:07,760
+This is getting complicated. It really
+seems you don't know how to count.
+
+131
+00:09:07,760 --> 00:09:11,400
+And the last answer was: "You're right,
+when copying such a long number
+
+132
+00:09:11,400 --> 00:09:14,320
+it's easy to make a mistake. I can give
+you the exact result
+
+133
+00:09:14,320 --> 00:09:18,200
+with all the digits. Could you please
+confirm how many zeros there are,
+
+134
+00:09:18,200 --> 00:09:21,760
+so I can do it?" OK.
+
+135
+00:09:21,760 --> 00:09:25,400
+When you talk to experts on this, they
+say: of course, the tokenizer
+
+136
+00:09:25,400 --> 00:09:29,120
+isn't prepared for such long strings; the
+model probably doesn't see the
+
+137
+00:09:29,120 --> 00:09:34,080
+whole number — it's a technical failure,
+not that the AI itself is incapable.
+
+138
+00:09:34,080 --> 00:09:39,440
+One more example, very quick, more
+visual. How many circles are in this image?
+
+139
+00:09:39,440 --> 00:09:44,080
+A 5 × 5 grid. "Counting points in the
+grid:
+
+140
+00:09:44,080 --> 00:09:48,280
+I need to count carefully." Very good. And
+the important part here: "I can
+
+141
+00:09:48,280 --> 00:09:53,640
+visually confirm there are 25 points."
+OK — result: 25.
+
+142
+00:09:53,640 --> 00:09:57,920
+And in this image — it's the same one,
+just two rows are slightly
+
+143
+00:09:57,920 --> 00:10:03,640
+shifted to the right. "The first row has
+5 points, the
+
+144
+00:10:03,640 --> 00:10:07,240
+second might have only four; it could be a
+shifted grid, for a total
+
+145
+00:10:07,240 --> 00:10:11,800
+of 28." Earlier it said it could "visually"
+confirm there were 25.
+
+146
+00:10:11,800 --> 00:10:15,320
+So, roughly around 25. "Let me count
+carefully; the last column
+
+147
+00:10:15,320 --> 00:10:21,280
+might already be counted — no, this point
+hasn't been counted; it's tricky," it says.
+
+148
+00:10:21,280 --> 00:10:24,840
+"I'm fairly confident there are five rows,
+but it's hard." Well,
+
+149
+00:10:24,840 --> 00:10:28,560
+"it seems there are five rows, and the
+second and fourth have only four
+
+150
+00:10:28,560 --> 00:10:34,600
+points — so, 23." Thank you very much.
+
+151
+00:10:34,600 --> 00:10:39,720
+So, beyond the anecdote of how a PhD
+in mathematics
+
+152
+00:10:39,720 --> 00:10:42,400
+can be unable to do this kind of thing,
+
+153
+00:10:42,400 --> 00:10:46,040
+the question is why — what's underneath
+it all.
+
+154
+00:10:46,040 --> 00:10:50,160
+And it all comes down to how we learn —
+what the learning process is
+
+155
+00:10:50,160 --> 00:10:54,080
+like in humans and in machines.
+Basically, learning has two
+
+156
+00:10:54,080 --> 00:10:57,839
+legs. On the one hand, we have
+memorization: the ability to
+
+157
+00:10:57,839 --> 00:11:01,320
+store information. And on the other, we
+have
+
+158
+00:11:01,320 --> 00:11:05,000
+generalization — that is, applying what
+we've learned to new
+
+159
+00:11:05,000 --> 00:11:07,560
+situations. Basically, that's what
+learning
+
+160
+00:11:07,560 --> 00:11:12,040
+consists of. And humans and machines
+behave in
+
+161
+00:11:12,040 --> 00:11:17,120
+wildly different ways in each of those two
+steps.
+
+162
+00:11:17,120 --> 00:11:21,640
+For example, in memory — there,
+artificial intelligence...
+
+163
+00:11:21,640 --> 00:11:25,160
+there's little to improve. Its capacity 
+is practically unlimited; if you want
+
+164
+00:11:25,160 --> 00:11:29,320
+to expand it, you plug in more hard
+drives, done. Absolute fidelity, error
+
+165
+00:11:29,320 --> 00:11:34,840
+correction — every bit is stored
+perfectly, it's impossible to lose it,
+
+166
+00:11:34,840 --> 00:11:39,400
+persistence for as long as it lasts, and
+instant transfer: what one AI knows,
+
+167
+00:11:39,400 --> 00:11:44,760
+another can know instantly. Human memory,
+on the other hand — well,
+
+168
+00:11:44,760 --> 00:11:48,920
+we all know roughly how that goes.
+Short-term memory:
+
+169
+00:11:48,920 --> 00:11:53,280
+you walk to the fridge, open it, and you
+no longer know why you're there.
+
+170
+00:11:53,280 --> 00:11:56,720
+Volatility is extreme; degradation has
+nothing to do with whether you
+
+171
+00:11:56,720 --> 00:12:00,560
+observed something earlier or later —
+the brain forgets and remembers
+
+172
+00:12:00,560 --> 00:12:03,880
+pretty much whatever it feels like.
+
+173
+00:12:03,880 --> 00:12:07,960
+And long-term memory isn't much better
+either — otherwise there wouldn't
+
+174
+00:12:07,960 --> 00:12:12,640
+be so many people thinking the eighties
+were a wonderful time.
+
+175
+00:12:12,640 --> 00:12:17,000
+We have false memories; our memories are
+reshaped by our
+
+176
+00:12:17,000 --> 00:12:21,240
+emotions, our sensations. And
+communicating what we have in our
+
+177
+00:12:21,240 --> 00:12:24,960
+memory is extremely hard for humans.
+
+178
+00:12:24,960 --> 00:12:28,160
+So, in memory, we're losing.
+
+179
+00:12:28,160 --> 00:12:33,040
+But generalization is a whole different
+story.
+
+180
+00:12:33,040 --> 00:12:38,200
+There, artificial intelligence — and in
+particular the systems
+
+181
+00:12:38,200 --> 00:12:41,839
+based on neural networks, which are all
+the rage these
+
+182
+00:12:41,839 --> 00:12:45,880
+days — has only one generalization
+mechanism: taking averages
+
+183
+00:12:45,880 --> 00:12:49,800
+It's the only mechanism they have.
+
+184
+00:12:49,800 --> 00:12:53,200
+To illustrate it, an example — one of the
+first problems
+
+185
+00:12:53,200 --> 00:12:56,680
+that neural networks solved with some
+competence:
+
+186
+00:12:56,680 --> 00:13:00,760
+recognizing handwritten digits.
+
+187
+00:13:00,760 --> 00:13:04,880
+There's a very famous database, called
+MNIST, with 60,000
+
+188
+00:13:04,880 --> 00:13:10,160
+examples of handwritten digits, all
+neatly cropped and framed,
+
+189
+00:13:10,160 --> 00:13:15,360
+and the neural network can learn from
+those 60,000 examples — that gives
+
+190
+00:13:15,360 --> 00:13:19,640
+us an idea of the order of magnitude — to
+recognize whether a digit is a 0,
+
+191
+00:13:19,640 --> 00:13:23,000
+1, 2 or 3. How do these networks
+generalize? Well, it's not
+
+192
+00:13:23,000 --> 00:13:26,880
+exactly this, but the idea would be
+
+193
+00:13:26,880 --> 00:13:30,760
+something like this. The concept of "zero"
+would be a
+
+194
+00:13:30,760 --> 00:13:34,840
+kind of average of what all the zeros in
+the data set
+
+195
+00:13:34,840 --> 00:13:38,080
+look like. It's really not that basic, and
+
+196
+00:13:38,080 --> 00:13:41,360
+AI systems have reached a very high level
+of sophistication in taking
+
+197
+00:13:41,360 --> 00:13:44,720
+averages. That is, it can take the average
+of a
+
+198
+00:13:44,720 --> 00:13:48,960
+region of the image, averages of averages,
+keep several examples for
+
+199
+00:13:48,960 --> 00:13:53,640
+each class. It does all of this. In fact,
+AI has reached the
+
+200
+00:13:53,640 --> 00:13:58,840
+point where it can average between "king"
+and "woman", and the result is
+
+201
+00:13:58,840 --> 00:14:01,240
+"queen" — which
+
+202
+00:14:01,240 --> 00:14:05,240
+is not trivial. I mean, there's a certain
+amount of
+
+203
+00:14:05,240 --> 00:14:09,520
+abstract reasoning there. Even so, this is
+something humans also
+
+204
+00:14:09,520 --> 00:14:13,400
+know how to do. Partly, again, because of
+our poor
+
+205
+00:14:13,400 --> 00:14:18,480
+memory, we're forced to discard details,
+do abstraction — we do something
+
+206
+00:14:18,480 --> 00:14:21,200
+similar. But we also have another
+generalization weapon
+
+207
+00:14:21,200 --> 00:14:25,880
+A weapon so powerful that 
+machines haven't
+
+208
+00:14:25,880 --> 00:14:32,280
+managed to master it so far. And that
+weapon is induction.
+
+209
+00:14:32,280 --> 00:14:35,760
+And what is induction? Well, to explain
+induction, we have to
+
+210
+00:14:35,760 --> 00:14:41,960
+go back some 2,300 years, to the time of
+Aristotle, when human
+
+211
+00:14:41,960 --> 00:14:46,240
+reasoning was formalized for the first
+time.
+
+212
+00:14:46,240 --> 00:14:49,320
+There are, roughly speaking, three
+distinct types of
+
+213
+00:14:49,320 --> 00:14:53,320
+reasoning. The first, and best known, is
+deductive
+
+214
+00:14:53,320 --> 00:14:57,440
+reasoning, nicely illustrated by the
+classic
+
+215
+00:14:57,440 --> 00:15:02,720
+syllogism. We observe a fact A, and we know
+that if A is true,
+
+216
+00:15:02,720 --> 00:15:06,320
+then C must be true too. Therefore, we
+conclude that C is true. There
+
+217
+00:15:06,320 --> 00:15:09,400
+should be a formula here, but it doesn't
+work. Anyway.
+
+218
+00:15:09,400 --> 00:15:14,440
+That's the idea. We have A, a rule that
+says A implies C, so
+
+219
+00:15:14,440 --> 00:15:19,160
+we conclude C. This is always correct. For
+example, reasoning of this
+
+220
+00:15:19,160 --> 00:15:23,000
+kind: "That bird is a raven; all ravens
+are black; therefore
+
+221
+00:15:23,000 --> 00:15:26,880
+that bird is black." Correct — this is
+always true. In fact,
+
+222
+00:15:26,880 --> 00:15:29,560
+it's the only kind of reasoning that is
+
+223
+00:15:29,560 --> 00:15:34,200
+allowed in mathematics. If you give a
+proof of something and any
+
+224
+00:15:34,200 --> 00:15:38,280
+intermediate reasoning doesn't follow
+this form,
+
+225
+00:15:38,280 --> 00:15:41,280
+it's immediately invalidated — nobody
+will accept it.
+
+226
+00:15:41,280 --> 00:15:45,280
+However, we humans do much more than
+this.
+
+227
+00:15:45,280 --> 00:15:48,880
+Because in this type of reasoning, the
+conclusion is always contained
+
+228
+00:15:48,880 --> 00:15:52,120
+within the premises; it doesn't expand
+what is known.
+
+229
+00:15:52,120 --> 00:15:57,640
+So, the next type of reasoning would be
+abduction.
+
+230
+00:15:57,640 --> 00:16:01,240
+Now we start getting into somewhat swampy
+territory.
+
+231
+00:16:01,240 --> 00:16:05,960
+It's a shame we can't see it, but anyway.
+
+232
+00:16:05,960 --> 00:16:10,040
+So, if deduction started from a rule going
+from an antecedent to a
+
+233
+00:16:10,040 --> 00:16:14,840
+consequent — observing the antecedent
+gives us the consequent —
+
+234
+00:16:14,840 --> 00:16:19,520
+abduction takes that same rule and flips
+it around.
+
+235
+00:16:19,520 --> 00:16:25,040
+If we observe the consequent, we conclude
+that the antecedent is true.
+
+236
+00:16:25,040 --> 00:16:28,560
+For example: that bird is black; we know
+that all
+
+237
+00:16:28,560 --> 00:16:33,000
+ravens are black; therefore, that bird is
+a raven.
+
+238
+00:16:33,000 --> 00:16:37,320
+Now, the purists would say: careful,
+
+239
+00:16:37,320 --> 00:16:41,400
+careful — you're making a mistake; you
+can't reason like that, you can't.
+
+240
+00:16:41,400 --> 00:16:45,200
+In fact, in philosophy that's what they
+taught us: it's a fallacy, the
+
+241
+00:16:45,200 --> 00:16:49,640
+fallacy of affirming the consequent, and
+we shouldn't rely on it.
+
+242
+00:16:49,640 --> 00:16:53,520
+And yet, this reasoning saves our lives
+every day, and we're applying
+
+243
+00:16:53,520 --> 00:16:56,880
+it constantly. For one thing, it's the
+basis of
+
+244
+00:16:56,880 --> 00:17:00,120
+diagnosis: normally, diseases are what
+cause the
+
+245
+00:17:00,120 --> 00:17:04,839
+symptoms. And yet, a doctor always starts
+from the symptoms and concludes
+
+246
+00:17:04,839 --> 00:17:08,839
+that you have a particular disease. They
+may be wrong,
+
+247
+00:17:08,839 --> 00:17:12,240
+but usually, based on experience, they
+manage to do it
+
+248
+00:17:12,240 --> 00:17:16,680
+correctly. Also a police officer trying to
+solve a crime —
+
+249
+00:17:16,680 --> 00:17:20,800
+they're all this type of reasoning. But
+it's not just a kind of reasoning we
+
+250
+00:17:20,800 --> 00:17:26,160
+apply consciously — intellectually
+sophisticated, aware
+
+251
+00:17:26,160 --> 00:17:29,800
+we might be wrong. No, no, no. Our brain
+runs on this
+
+252
+00:17:29,800 --> 00:17:34,960
+constantly. In fact, human perception is
+an abductive process.
+
+253
+00:17:34,960 --> 00:17:40,200
+For example, if I say to you: we're having
+a critical argument with our boss —
+
+254
+00:17:40,200 --> 00:17:45,600
+what's the best way to end it?
+[Board: "h_ja de _uta"...]
+
+255
+00:17:45,600 --> 00:17:49,520
+["Hija de puta"?! Well, of course — with
+a "hoja de ruta": a roadmap —]
+
+256
+00:17:49,520 --> 00:17:54,350
+to clarify the situation and move forward.
+
+257
+00:17:54,350 --> 00:17:54,360
+
+
+258
+00:17:54,360 --> 00:17:59,360
+And finally, we arrive at the definitive
+mode: induction.
+
+259
+00:17:59,360 --> 00:18:04,880
+What deduction did was start from an
+implication rule, going from
+
+260
+00:18:04,880 --> 00:18:08,760
+antecedent to consequent; abduction, from
+consequent to antecedent.
+
+261
+00:18:08,760 --> 00:18:13,040
+Induction observes two facts and says:
+fine, the first implies the
+
+262
+00:18:13,040 --> 00:18:17,960
+second — we create the rule. The
+reasoning: that bird is black,
+
+263
+00:18:17,960 --> 00:18:23,720
+that bird is a raven; therefore, all black
+birds are ravens.
+
+264
+00:18:23,720 --> 00:18:27,240
+Now you'll say: no way, I'm not buying
+that. I'm so sorry — look:
+
+265
+00:18:27,240 --> 00:18:31,960
+abduction, fine, you can pair it with
+probabilities. But no, we can't
+
+266
+00:18:31,960 --> 00:18:35,400
+reason like that, or this would be a
+disaster.
+
+267
+00:18:35,400 --> 00:18:39,320
+However, I'd ask for a little perspective,
+because
+
+268
+00:18:39,320 --> 00:18:43,600
+this really is exactly how we reason all
+the time.
+
+269
+00:18:43,600 --> 00:18:48,360
+In fact, in this example, if we swap "bird"
+for "person" and "raven" for
+
+270
+00:18:48,360 --> 00:18:52,560
+"criminal", we already have a full 
+political party manifesto.
+
+271
+00:18:52,560 --> 00:18:56,280
+And, sadly, quite a successful one these
+
+272
+00:18:56,280 --> 00:19:00,800
+days. But this really is how we reason.
+
+273
+00:19:00,800 --> 00:19:04,480
+That's why induction is the basis of the
+best — and also the worst —
+
+274
+00:19:04,480 --> 00:19:09,040
+of human reasoning. On the one hand, it's
+the origin of our
+
+275
+00:19:09,040 --> 00:19:12,920
+prejudices. Say we're driving down the
+motorway at 120kph,
+
+276
+00:19:12,920 --> 00:19:17,040
+overtaking a truck, and a BMW shows up in
+the rear-view mirror.
+
+277
+00:19:17,040 --> 00:19:20,760
+We say: right, in less than 10 seconds I'm
+going to get a flash of
+
+278
+00:19:20,760 --> 00:19:24,200
+headlights, probably a blast of the horn,
+
+279
+00:19:24,200 --> 00:19:29,320
+and eventually I'll be overtaken on the
+right — without a blinker, of course.
+
+280
+00:19:29,320 --> 00:19:33,040
+But we all know this isn't right; it's a
+prejudice. Not all
+
+281
+00:19:33,040 --> 00:19:38,840
+BMW drivers do this, right? No, not all of
+them.
+
+282
+00:19:38,840 --> 00:19:43,350
+Audi and Porsche drivers do it too.
+
+283
+00:19:43,350 --> 00:19:43,360
+
+
+284
+00:19:43,360 --> 00:19:47,320
+But this reasoning is also what allows an
+apple to fall on
+
+285
+00:19:47,320 --> 00:19:52,920
+our head and lets us say: ah, the Moon does
+exactly the same thing.
+
+286
+00:19:52,920 --> 00:19:56,720
+And from there, derive a universal law of
+gravitation that lets us
+
+287
+00:19:56,720 --> 00:20:00,440
+explain all the motions of the universe.
+
+288
+00:20:00,440 --> 00:20:03,960
+And that's the beautiful part: it's the
+same reasoning scheme,
+
+289
+00:20:03,960 --> 00:20:09,480
+but it can lead us to the best and to the
+worst as people.
+
+290
+00:20:09,480 --> 00:20:14,160
+So, to wrap up, I wanted to share some
+final thoughts —
+
+291
+00:20:14,160 --> 00:20:20,670
+personal ones; not everyone will probably
+agree, but
+
+292
+00:20:20,670 --> 00:20:20,680
+
+
+293
+00:20:20,680 --> 00:20:24,320
+the talk was titled "The mathematician who
+didn't know how to count,"
+
+294
+00:20:24,320 --> 00:20:27,880
+but it really should be "The mathematician
+who couldn't count."
+
+295
+00:20:27,880 --> 00:20:31,560
+No matter the amount of data, no matter
+how much computing power we throw
+
+296
+00:20:31,560 --> 00:20:35,960
+at language models, this ability — given
+how they're
+
+297
+00:20:35,960 --> 00:20:40,520
+designed — they will never acquire.
+
+298
+00:20:40,520 --> 00:20:44,480
+They'll be able to cheat so these things
+don't happen when people ask,
+
+299
+00:20:44,480 --> 00:20:48,590
+but deep down they won't have that
+ability.
+
+300
+00:20:48,590 --> 00:20:48,600
+
+
+301
+00:20:48,600 --> 00:20:51,840
+And this really is a very personal
+opinion: what we've seen in
+
+302
+00:20:51,840 --> 00:20:54,840
+AI over the last few years
+
+303
+00:20:54,840 --> 00:21:00,120
+is not so much the beginning as the
+culmination of a technology after 40
+
+304
+00:21:00,120 --> 00:21:03,960
+years of technical development —
+impressive development, certainly, but
+
+305
+00:21:03,960 --> 00:21:07,760
+it's as far as they could get. What
+they're promising us — that in 5 years
+
+306
+00:21:07,760 --> 00:21:11,880
+human work will disappear — will be
+delivered by a technology that
+
+307
+00:21:11,880 --> 00:21:18,120
+doesn't exist today. They may create it
+or not, but
+
+308
+00:21:18,120 --> 00:21:22,600
+that's how I see it. And lastly,
+
+309
+00:21:22,600 --> 00:21:27,000
+let me say that even today we still have
+unique abilities to
+
+310
+00:21:27,000 --> 00:21:30,480
+discover reality. So please, let's not
+allow them to be
+
+311
+00:21:30,480 --> 00:21:35,280
+used against us. Thank you very much.
+
